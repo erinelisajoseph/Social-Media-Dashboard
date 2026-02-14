@@ -1,0 +1,271 @@
+============================================================
+DATA PREPROCESSING
+============================================================
+✓ Data preprocessing completed
+  - Total records: 100
+  - Date range: 2023-01-01 to 2023-12-31
+  - Platforms: Facebook, Instagram, Twitter
+
+
+============================================================
+SOCIAL MEDIA ENGAGEMENT ANALYSIS REPORT
+============================================================
+
+============================================================
+BASIC STATISTICS
+============================================================
+
+1. Overall Engagement Metrics:
+------------------------------------------------------------
+         likes  comments  shares  total_engagement
+count   100.00    100.00  100.00            100.00
+mean   2381.81    202.66  415.65           3000.12
+std    1632.57    138.84  283.88           1773.56
+min      15.00     10.00   16.00            435.00
+25%     895.75     89.75  183.00           1497.25
+50%    2220.00    171.00  356.50           2612.50
+75%    3593.25    299.00  689.50           4408.25
+max    5000.00    500.00  993.00           6410.00
+
+2. Platform Distribution:
+------------------------------------------------------------
+  Instagram: 36 posts (36.0%)
+  Facebook: 32 posts (32.0%)
+  Twitter: 32 posts (32.0%)
+
+3. Post Type Distribution:
+------------------------------------------------------------
+  carousel: 26 posts (26.0%)
+  video: 23 posts (23.0%)
+  text: 21 posts (21.0%)
+  image: 17 posts (17.0%)
+  poll: 13 posts (13.0%)
+
+4. Sentiment Distribution:
+------------------------------------------------------------
+  positive: 46 posts (46.0%)
+  neutral: 27 posts (27.0%)
+  negative: 27 posts (27.0%)
+
+============================================================
+PLATFORM ANALYSIS
+============================================================
+
+Platform Performance Metrics:
+------------------------------------------------------------
+             likes                           ... total_engagement                  post_id
+              mean  median      std     sum  ...           median      std     sum   count
+platform                                     ...                                          
+Facebook   2699.75  2415.5  1579.81   86392  ...           3155.5  1727.42  109537      32
+Instagram  2999.83  3227.0  1726.95  107994  ...           3632.0  1758.69  135268      36
+Twitter    1368.59  1225.5  1020.36   43795  ...           1525.0  1020.20   55207      32
+
+[3 rows x 17 columns]
+
+🏆 Best Performing Platform: Instagram
+   Average Engagement: 3757.44
+
+============================================================
+CONTENT TYPE ANALYSIS
+============================================================
+
+Content Type Performance:
+------------------------------------------------------------
+             likes         comments  ... total_engagement         post_id
+              mean  median     mean  ...             mean  median   count
+post_type                            ...                                 
+carousel   2263.58  1976.5   236.00  ...          3030.73  2579.0      26
+image      2032.76  1694.0   197.18  ...          2601.47  2362.0      17
+poll       3061.08  2990.0   214.54  ...          3746.38  3547.0      13
+text       1815.29  2013.0   138.38  ...          2228.62  2318.0      21
+video      2906.78  3398.0   221.00  ...          3542.78  4032.0      23
+
+[5 rows x 9 columns]
+
+🏆 Best Performing Content Type: poll
+   Average Engagement: 3746.38
+
+============================================================
+TEMPORAL ANALYSIS
+============================================================
+
+1. Performance by Day of Week:
+------------------------------------------------------------
+  Sunday: 3478.14 avg engagement
+  Friday: 3316.69 avg engagement
+  Wednesday: 3264.94 avg engagement
+  Tuesday: 2989.53 avg engagement
+  Thursday: 2854.50 avg engagement
+  Saturday: 2467.40 avg engagement
+  Monday: 2208.45 avg engagement
+
+🏆 Best Day: Sunday (3478.14 avg engagement)
+
+2. Top 5 Best Hours to Post:
+------------------------------------------------------------
+  1. 01:00 - 5482.00 avg engagement
+  2. 21:00 - 4865.00 avg engagement
+  3. 09:00 - 4811.50 avg engagement
+  4. 04:00 - 4409.00 avg engagement
+  5. 14:00 - 4136.50 avg engagement
+
+3. Performance by Month:
+------------------------------------------------------------
+  March: 3666.83 avg engagement
+  January: 3662.50 avg engagement
+  September: 3554.00 avg engagement
+  April: 3518.17 avg engagement
+  December: 3253.30 avg engagement
+  July: 3244.38 avg engagement
+  February: 3013.75 avg engagement
+  November: 2784.12 avg engagement
+  August: 2764.25 avg engagement
+  May: 2621.12 avg engagement
+  June: 2598.40 avg engagement
+  October: 1600.75 avg engagement
+
+============================================================
+SENTIMENT ANALYSIS
+============================================================
+
+Sentiment Impact on Engagement:
+------------------------------------------------------------
+                   likes  comments  shares  total_engagement  post_id
+sentiment_score                                                      
+negative         2807.78    229.96  560.85           3598.59       27
+neutral          1801.78    197.41  372.04           2371.22       27
+positive         2472.24    189.72  356.02           3017.98       46
+
+
+Sentiment Distribution by Platform:
+------------------------------------------------------------
+sentiment_score  negative  neutral  positive
+platform                                    
+Facebook            34.38    28.12     37.50
+Instagram           38.89    22.22     38.89
+Twitter              6.25    31.25     62.50
+
+============================================================
+CORRELATION ANALYSIS
+============================================================
+
+Correlation Matrix:
+------------------------------------------------------------
+                  likes  comments  ...  post_hour  day_of_week
+likes             1.000     0.295  ...     -0.171        0.099
+comments          0.295     1.000  ...     -0.026        0.134
+shares            0.244     0.255  ...     -0.024        0.043
+total_engagement  0.983     0.391  ...     -0.163        0.108
+engagement_rate   0.983     0.391  ...     -0.163        0.108
+virality_score   -0.305    -0.024  ...      0.217       -0.092
+post_hour        -0.171    -0.026  ...      1.000       -0.078
+day_of_week       0.099     0.134  ...     -0.078        1.000
+
+[8 rows x 8 columns]
+
+
+Strongest Positive Correlations:
+------------------------------------------------------------
+  1. total_engagement ↔ engagement_rate: 1.000
+  2. likes ↔ total_engagement: 0.983
+  3. likes ↔ engagement_rate: 0.983
+  4. shares ↔ engagement_rate: 0.405
+  5. shares ↔ total_engagement: 0.405
+
+============================================================
+CLUSTERING ANALYSIS
+============================================================
+
+Post Clusters:
+------------------------------------------------------------
+                     likes  comments  shares  total_engagement  post_id
+Low Engagement     3079.52    159.90  751.62           3991.05       21
+Medium Engagement  3510.68    419.73  551.50           4481.91       22
+High Engagement    1689.05    134.63  239.44           2063.12       57
+
+
+Cluster Characteristics:
+------------------------------------------------------------
+
+Low Engagement:
+  - Posts: 21
+  - Avg Total Engagement: 3991.05
+  - Most common platform: Instagram
+  - Most common post type: carousel
+  - Most common sentiment: negative
+
+Medium Engagement:
+  - Posts: 22
+  - Avg Total Engagement: 4481.91
+  - Most common platform: Instagram
+  - Most common post type: carousel
+  - Most common sentiment: negative
+
+High Engagement:
+  - Posts: 57
+  - Avg Total Engagement: 2063.12
+  - Most common platform: Twitter
+  - Most common post type: text
+  - Most common sentiment: positive
+
+============================================================
+TOP PERFORMING POSTS
+============================================================
+
+Top 10 Posts by Total Engagement:
+------------------------------------------------------------
+ post_id  platform post_type  post_day sentiment_score  likes  comments  shares  total_engagement
+      39  Facebook     video    Sunday         neutral   5000       430     980              6410
+      31  Facebook      poll    Sunday        negative   4795       449     978              6222
+      74 Instagram     video    Friday        positive   5000       454     744              6198
+       3 Instagram      poll   Tuesday        negative   4955       408     688              6051
+      60 Instagram  carousel    Friday        positive   4763       332     956              6051
+      83 Instagram     video Wednesday        negative   5000       173     792              5965
+      42 Instagram     video  Thursday        negative   4929       252     730              5911
+      75  Facebook     video Wednesday        positive   5000       500     404              5904
+      47  Facebook      poll   Tuesday        negative   4726        44     993              5763
+      82 Instagram  carousel    Sunday        negative   4656       314     757              5727
+
+
+Bottom 10 Posts by Total Engagement:
+------------------------------------------------------------
+ post_id  platform post_type  post_day sentiment_score  likes  comments  shares  total_engagement
+      12   Twitter     video  Thursday        positive    304        42      89               435
+      98   Twitter      text  Saturday        positive    229       179      38               446
+      13  Facebook  carousel  Saturday        negative     45        78     375               498
+      33   Twitter     video Wednesday        positive    119       147     240               506
+      63   Twitter     image    Monday         neutral    227       163     127               517
+      87 Instagram      text   Tuesday         neutral     15        70     454               539
+      69   Twitter     image  Saturday         neutral    187        89     284               560
+      20  Facebook     image  Thursday        positive    455        86      79               620
+      59   Twitter     video    Sunday         neutral    344        99     194               637
+       6 Instagram  carousel    Friday         neutral    256       186     211               653
+
+============================================================
+KEY INSIGHTS & RECOMMENDATIONS
+============================================================
+
+📊 Key Insights:
+------------------------------------------------------------
+  1. Instagram generates the highest average engagement
+  2. poll posts perform best, while text posts perform worst
+  3. Best posting time is Sunday at 1:00
+  4. Posts with negative sentiment perform best
+  5. Average virality score is 96.33%
+  6. Engagement composition: 79.4% likes, 6.8% comments, 13.9% shares
+
+
+💡 Recommendations:
+------------------------------------------------------------
+  1. Focus on creating more poll content
+  2. Post primarily on Sundays
+  3. Schedule posts around 1:00
+  4. Prioritize Instagram for maximum reach
+  5. Maintain negative sentiment in content
+  6. Create shareable content to increase virality
+
+============================================================
+ANALYSIS COMPLETE
+============================================================
+
+✓ Processed data exported to: /home/claude/processed_social_media_data.csv
